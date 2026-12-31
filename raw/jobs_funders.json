@@ -1,0 +1,762 @@
+[
+ {
+  "name": "funder_F4320335900",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320335900",
+  "label": "Central Mechanical Engineering Research Institute, Council of Scientific and Industrial Research",
+  "ids": [
+   "F4320335900"
+  ],
+  "site_findings": 3,
+  "site_papers": 43
+ },
+ {
+  "name": "funder_F4320324433",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320324433",
+  "label": "King Khalid University",
+  "ids": [
+   "F4320324433"
+  ],
+  "site_findings": 25,
+  "site_papers": 5875
+ },
+ {
+  "name": "funder_F4320325124",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320325124",
+  "label": "CYTED Ciencia y Tecnología para el Desarrollo",
+  "ids": [
+   "F4320325124"
+  ],
+  "site_findings": 3,
+  "site_papers": 1008
+ },
+ {
+  "name": "funder_F4320317799",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320317799",
+  "label": "Health Commission of Hebei Province",
+  "ids": [
+   "F4320317799"
+  ],
+  "site_findings": 3,
+  "site_papers": 1081
+ },
+ {
+  "name": "funder_F4320327803",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320327803",
+  "label": "Shanghai Rising-Star Program",
+  "ids": [
+   "F4320327803"
+  ],
+  "site_findings": 3,
+  "site_papers": 2795
+ },
+ {
+  "name": "funder_F4320325599",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320325599",
+  "label": "University of Science and Technology of China",
+  "ids": [
+   "F4320325599"
+  ],
+  "site_findings": 3,
+  "site_papers": 3450
+ },
+ {
+  "name": "funder_F4320306136",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320306136",
+  "label": "Michael J. Fox Foundation for Parkinson's Research",
+  "ids": [
+   "F4320306136"
+  ],
+  "site_findings": 3,
+  "site_papers": 5987
+ },
+ {
+  "name": "funder_F4320322999",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322999",
+  "label": "Shanghai Jiao Tong University",
+  "ids": [
+   "F4320322999"
+  ],
+  "site_findings": 6,
+  "site_papers": 13770
+ },
+ {
+  "name": "funder_F4320323172",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320323172",
+  "label": "Natural Science Foundation of Chongqing",
+  "ids": [
+   "F4320323172"
+  ],
+  "site_findings": 3,
+  "site_papers": 7085
+ },
+ {
+  "name": "funder_F4320324787",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320324787",
+  "label": "Peking University",
+  "ids": [
+   "F4320324787"
+  ],
+  "site_findings": 6,
+  "site_papers": 16520
+ },
+ {
+  "name": "funder_F4320308269",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320308269",
+  "label": "Alexander von Humboldt-Stiftung",
+  "ids": [
+   "F4320308269"
+  ],
+  "site_findings": 4,
+  "site_papers": 11240
+ },
+ {
+  "name": "funder_F4320321106",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321106",
+  "label": "Ministry of Education of the People's Republic of China",
+  "ids": [
+   "F4320321106"
+  ],
+  "site_findings": 4,
+  "site_papers": 12855
+ },
+ {
+  "name": "funder_F4320319880",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320319880",
+  "label": "Government of Canada",
+  "ids": [
+   "F4320319880"
+  ],
+  "site_findings": 3,
+  "site_papers": 9670
+ },
+ {
+  "name": "funder_F4320322919",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322919",
+  "label": "Natural Science Foundation of Beijing Municipality",
+  "ids": [
+   "F4320322919"
+  ],
+  "site_findings": 3,
+  "site_papers": 9829
+ },
+ {
+  "name": "funder_F4320334771",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334771",
+  "label": "Science and Engineering Research Board",
+  "ids": [
+   "F4320334771"
+  ],
+  "site_findings": 4,
+  "site_papers": 13328
+ },
+ {
+  "name": "funder_F4320338453",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320338453",
+  "label": "HORIZON EUROPE European Research Council",
+  "ids": [
+   "F4320338453"
+  ],
+  "site_findings": 3,
+  "site_papers": 10638
+ },
+ {
+  "name": "funder_F4320309612",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320309612",
+  "label": "Natural Science Foundation of Shanghai",
+  "ids": [
+   "F4320309612"
+  ],
+  "site_findings": 3,
+  "site_papers": 10790
+ },
+ {
+  "name": "funder_F4320321851",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321851",
+  "label": "Fudan University",
+  "ids": [
+   "F4320321851"
+  ],
+  "site_findings": 3,
+  "site_papers": 11215
+ },
+ {
+  "name": "funder_F7311471023",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F7311471023",
+  "label": "NextGenerationEU",
+  "ids": [
+   "F7311471023"
+  ],
+  "site_findings": 6,
+  "site_papers": 23116
+ },
+ {
+  "name": "funder_F4320335787",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320335787",
+  "label": "Fundamental Research Funds for the Central Universities",
+  "ids": [
+   "F4320335787"
+  ],
+  "site_findings": 17,
+  "site_papers": 65775
+ },
+ {
+  "name": "funder_F4320321543",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321543",
+  "label": "China Postdoctoral Science Foundation",
+  "ids": [
+   "F4320321543"
+  ],
+  "site_findings": 12,
+  "site_papers": 49062
+ },
+ {
+  "name": "funder_F4320321605",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321605",
+  "label": "Government of Jiangsu Province",
+  "ids": [
+   "F4320321605"
+  ],
+  "site_findings": 11,
+  "site_papers": 47506
+ },
+ {
+  "name": "funder_F4320322434",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322434",
+  "label": "Max-Planck-Gesellschaft",
+  "ids": [
+   "F4320322434"
+  ],
+  "site_findings": 4,
+  "site_papers": 18240
+ },
+ {
+  "name": "funder_F4320321885",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321885",
+  "label": "Science and Technology Commission of Shanghai Municipality",
+  "ids": [
+   "F4320321885"
+  ],
+  "site_findings": 5,
+  "site_papers": 22995
+ },
+ {
+  "name": "funder_F4320337111",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337111",
+  "label": "Basic and Applied Basic Research Foundation of Guangdong Province",
+  "ids": [
+   "F4320337111"
+  ],
+  "site_findings": 4,
+  "site_papers": 19319
+ },
+ {
+  "name": "funder_F4320321655",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321655",
+  "label": "Science and Technology Development Fund",
+  "ids": [
+   "F4320321655"
+  ],
+  "site_findings": 3,
+  "site_papers": 15291
+ },
+ {
+  "name": "funder_F4320327918",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320327918",
+  "label": "H. Lundbeck A/S",
+  "ids": [
+   "F4320327918"
+  ],
+  "site_findings": 3,
+  "site_papers": 15510
+ },
+ {
+  "name": "funder_F4320320717",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320320717",
+  "label": "Department of Biotechnology, Ministry of Science and Technology, India",
+  "ids": [
+   "F4320320717"
+  ],
+  "site_findings": 3,
+  "site_papers": 16389
+ },
+ {
+  "name": "funder_F4320320719",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320320719",
+  "label": "Department of Science and Technology, Ministry of Science and Technology, India",
+  "ids": [
+   "F4320320719"
+  ],
+  "site_findings": 4,
+  "site_papers": 21965
+ },
+ {
+  "name": "funder_F4320322724",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322724",
+  "label": "Ministry of Education, India",
+  "ids": [
+   "F4320322724"
+  ],
+  "site_findings": 3,
+  "site_papers": 16672
+ },
+ {
+  "name": "funder_F4320329860",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320329860",
+  "label": "National Science and Technology Major Project",
+  "ids": [
+   "F4320329860"
+  ],
+  "site_findings": 3,
+  "site_papers": 16999
+ },
+ {
+  "name": "funder_F4320322769",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322769",
+  "label": "Natural Science Foundation of Jiangsu Province",
+  "ids": [
+   "F4320322769"
+  ],
+  "site_findings": 4,
+  "site_papers": 23224
+ },
+ {
+  "name": "funder_F4320306082",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320306082",
+  "label": "Howard Hughes Medical Institute",
+  "ids": [
+   "F4320306082"
+  ],
+  "site_findings": 8,
+  "site_papers": 46672
+ },
+ {
+  "name": "funder_F4320306811",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320306811",
+  "label": "Research to Prevent Blindness",
+  "ids": [
+   "F4320306811"
+  ],
+  "site_findings": 3,
+  "site_papers": 19176
+ },
+ {
+  "name": "funder_F4320321001",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321001",
+  "label": "National Natural Science Foundation of China",
+  "ids": [
+   "F4320321001"
+  ],
+  "site_findings": 123,
+  "site_papers": 786789
+ },
+ {
+  "name": "funder_F4320321133",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321133",
+  "label": "Chinese Academy of Sciences",
+  "ids": [
+   "F4320321133"
+  ],
+  "site_findings": 7,
+  "site_papers": 46708
+ },
+ {
+  "name": "funder_F4320335777",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320335777",
+  "label": "National Key Research and Development Program of China",
+  "ids": [
+   "F4320335777"
+  ],
+  "site_findings": 27,
+  "site_papers": 181855
+ },
+ {
+  "name": "funder_F4320338464",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320338464",
+  "label": "Natural Science Foundation of Zhejiang Province",
+  "ids": [
+   "F4320338464"
+  ],
+  "site_findings": 4,
+  "site_papers": 28202
+ },
+ {
+  "name": "funder_F4320338335",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320338335",
+  "label": "H2020 European Research Council",
+  "ids": [
+   "F4320338335"
+  ],
+  "site_findings": 8,
+  "site_papers": 58348
+ },
+ {
+  "name": "funder_F4320337350",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337350",
+  "label": "National Eye Institute",
+  "ids": [
+   "F4320337350"
+  ],
+  "site_findings": 9,
+  "site_papers": 69383
+ },
+ {
+  "name": "funder_F4320325957",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320325957",
+  "label": "Novo Nordisk Fonden",
+  "ids": [
+   "F4320325957"
+  ],
+  "site_findings": 3,
+  "site_papers": 23315
+ },
+ {
+  "name": "funder_F4320334704",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334704",
+  "label": "Australian Research Council",
+  "ids": [
+   "F4320334704"
+  ],
+  "site_findings": 4,
+  "site_papers": 33350
+ },
+ {
+  "name": "funder_F4320322725",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322725",
+  "label": "China Scholarship Council",
+  "ids": [
+   "F4320322725"
+  ],
+  "site_findings": 4,
+  "site_papers": 34431
+ },
+ {
+  "name": "funder_F4320324174",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320324174",
+  "label": "Natural Science Foundation of Shandong Province",
+  "ids": [
+   "F4320324174"
+  ],
+  "site_findings": 3,
+  "site_papers": 27308
+ },
+ {
+  "name": "funder_F4320332999",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320332999",
+  "label": "Horizon 2020 Framework Programme",
+  "ids": [
+   "F4320332999"
+  ],
+  "site_findings": 5,
+  "site_papers": 45651
+ },
+ {
+  "name": "funder_F4320332167",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320332167",
+  "label": "Directorate for Biological Sciences",
+  "ids": [
+   "F4320332167"
+  ],
+  "site_findings": 4,
+  "site_papers": 37204
+ },
+ {
+  "name": "funder_F4320322436",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322436",
+  "label": "Novo Nordisk",
+  "ids": [
+   "F4320322436"
+  ],
+  "site_findings": 3,
+  "site_papers": 28349
+ },
+ {
+  "name": "funder_F4320320924",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320320924",
+  "label": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+  "ids": [
+   "F4320320924"
+  ],
+  "site_findings": 6,
+  "site_papers": 59195
+ },
+ {
+  "name": "funder_F4320320879",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320320879",
+  "label": "Deutsche Forschungsgemeinschaft",
+  "ids": [
+   "F4320320879"
+  ],
+  "site_findings": 17,
+  "site_papers": 176862
+ },
+ {
+  "name": "funder_F4320321181",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320321181",
+  "label": "Austrian Science Fund",
+  "ids": [
+   "F4320321181"
+  ],
+  "site_findings": 3,
+  "site_papers": 33115
+ },
+ {
+  "name": "funder_F4320320912",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320320912",
+  "label": "Ministry of Education, Culture, Sports, Science and Technology",
+  "ids": [
+   "F4320320912"
+  ],
+  "site_findings": 5,
+  "site_papers": 58831
+ },
+ {
+  "name": "funder_F4320320300",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320320300",
+  "label": "European Commission",
+  "ids": [
+   "F4320320300"
+  ],
+  "site_findings": 20,
+  "site_papers": 262148
+ },
+ {
+  "name": "funder_F4320306076",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320306076",
+  "label": "National Science Foundation",
+  "ids": [
+   "F4320306076"
+  ],
+  "site_findings": 20,
+  "site_papers": 275249
+ },
+ {
+  "name": "funder_F4320335598",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320335598",
+  "label": "Agencia Estatal de Investigación",
+  "ids": [
+   "F4320335598"
+  ],
+  "site_findings": 3,
+  "site_papers": 42846
+ },
+ {
+  "name": "funder_F4320335322",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320335322",
+  "label": "European Regional Development Fund",
+  "ids": [
+   "F4320335322"
+  ],
+  "site_findings": 5,
+  "site_papers": 71854
+ },
+ {
+  "name": "funder_F4320337352",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337352",
+  "label": "National Institute on Deafness and Other Communication Disorders",
+  "ids": [
+   "F4320337352"
+  ],
+  "site_findings": 3,
+  "site_papers": 43856
+ },
+ {
+  "name": "funder_F4320306078",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320306078",
+  "label": "U.S. Department of Defense",
+  "ids": [
+   "F4320306078"
+  ],
+  "site_findings": 4,
+  "site_papers": 59089
+ },
+ {
+  "name": "funder_F4320328359",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320328359",
+  "label": "Ministry of Science and ICT, South Korea",
+  "ids": [
+   "F4320328359"
+  ],
+  "site_findings": 4,
+  "site_papers": 61616
+ },
+ {
+  "name": "funder_F4320334593",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334593",
+  "label": "Natural Sciences and Engineering Research Council of Canada",
+  "ids": [
+   "F4320334593"
+  ],
+  "site_findings": 4,
+  "site_papers": 63870
+ },
+ {
+  "name": "funder_F4320337359",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337359",
+  "label": "National Institute of Neurological Disorders and Stroke",
+  "ids": [
+   "F4320337359"
+  ],
+  "site_findings": 11,
+  "site_papers": 189827
+ },
+ {
+  "name": "funder_F4320334627",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334627",
+  "label": "Engineering and Physical Sciences Research Council",
+  "ids": [
+   "F4320334627"
+  ],
+  "site_findings": 3,
+  "site_papers": 52862
+ },
+ {
+  "name": "funder_F4320337363",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337363",
+  "label": "National Institute of Biomedical Imaging and Bioengineering",
+  "ids": [
+   "F4320337363"
+  ],
+  "site_findings": 4,
+  "site_papers": 74506
+ },
+ {
+  "name": "funder_F4320337354",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337354",
+  "label": "National Institute of General Medical Sciences",
+  "ids": [
+   "F4320337354"
+  ],
+  "site_findings": 20,
+  "site_papers": 388315
+ },
+ {
+  "name": "funder_F4320322120",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322120",
+  "label": "National Research Foundation of Korea",
+  "ids": [
+   "F4320322120"
+  ],
+  "site_findings": 5,
+  "site_papers": 106508
+ },
+ {
+  "name": "funder_F4320334629",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334629",
+  "label": "Biotechnology and Biological Sciences Research Council",
+  "ids": [
+   "F4320334629"
+  ],
+  "site_findings": 3,
+  "site_papers": 66483
+ },
+ {
+  "name": "funder_F4320337346",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337346",
+  "label": "National Institute of Mental Health",
+  "ids": [
+   "F4320337346"
+  ],
+  "site_findings": 8,
+  "site_papers": 177638
+ },
+ {
+  "name": "funder_F4320337337",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337337",
+  "label": "National Institute on Aging",
+  "ids": [
+   "F4320337337"
+  ],
+  "site_findings": 8,
+  "site_papers": 192952
+ },
+ {
+  "name": "funder_F4320334506",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334506",
+  "label": "Canadian Institutes of Health Research",
+  "ids": [
+   "F4320334506"
+  ],
+  "site_findings": 4,
+  "site_papers": 101600
+ },
+ {
+  "name": "funder_F4320332161",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320332161",
+  "label": "National Institutes of Health",
+  "ids": [
+   "F4320332161"
+  ],
+  "site_findings": 52,
+  "site_papers": 1426189
+ },
+ {
+  "name": "funder_F4320337357",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337357",
+  "label": "National Institute of Diabetes and Digestive and Kidney Diseases",
+  "ids": [
+   "F4320337357"
+  ],
+  "site_findings": 7,
+  "site_papers": 228681
+ },
+ {
+  "name": "funder_F4320311904",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320311904",
+  "label": "Wellcome Trust",
+  "ids": [
+   "F4320311904"
+  ],
+  "site_findings": 4,
+  "site_papers": 152672
+ },
+ {
+  "name": "funder_F4320337351",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337351",
+  "label": "National Cancer Institute",
+  "ids": [
+   "F4320337351"
+  ],
+  "site_findings": 11,
+  "site_papers": 454791
+ },
+ {
+  "name": "funder_F4320334764",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334764",
+  "label": "Japan Society for the Promotion of Science",
+  "ids": [
+   "F4320334764"
+  ],
+  "site_findings": 5,
+  "site_papers": 237839
+ },
+ {
+  "name": "funder_F4320334626",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320334626",
+  "label": "Medical Research Council",
+  "ids": [
+   "F4320334626"
+  ],
+  "site_findings": 3,
+  "site_papers": 165107
+ },
+ {
+  "name": "funder_F4320337338",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320337338",
+  "label": "National Heart, Lung, and Blood Institute",
+  "ids": [
+   "F4320337338"
+  ],
+  "site_findings": 4,
+  "site_papers": 299298
+ },
+ {
+  "name": "funder_F4320322922",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.id:F4320322922",
+  "label": "Science and Technology Department of Sichuan Province",
+  "ids": [
+   "F4320322922"
+  ],
+  "site_findings": 6,
+  "site_papers": 8369
+ }
+]

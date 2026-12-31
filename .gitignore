@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+raw/snapshot_pmc/
+raw/snapshot_pmc/*.tmp
+raw/*.log
+raw/epmc/
+raw/findings_list.html
+.env
+.env.*
+.DS_Store

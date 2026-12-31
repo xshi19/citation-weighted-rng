@@ -1,0 +1,167 @@
+[
+ {
+  "name": "country_SA",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:SA",
+  "label": "Saudi Arabia"
+ },
+ {
+  "name": "country_JO",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:JO",
+  "label": "Jordan"
+ },
+ {
+  "name": "country_AE",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:AE",
+  "label": "United Arab Emirates"
+ },
+ {
+  "name": "country_CN",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:CN",
+  "label": "China"
+ },
+ {
+  "name": "country_ET",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:ET",
+  "label": "Ethiopia"
+ },
+ {
+  "name": "country_PK",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:PK",
+  "label": "Pakistan"
+ },
+ {
+  "name": "country_EG",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:EG",
+  "label": "Egypt"
+ },
+ {
+  "name": "country_RO",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:RO",
+  "label": "Romania"
+ },
+ {
+  "name": "country_SG",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:SG",
+  "label": "Singapore"
+ },
+ {
+  "name": "country_MX",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:MX",
+  "label": "Mexico"
+ },
+ {
+  "name": "country_MY",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:MY",
+  "label": "Malaysia"
+ },
+ {
+  "name": "country_IN",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:IN",
+  "label": "India"
+ },
+ {
+  "name": "country_TR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:TR",
+  "label": "Turkey"
+ },
+ {
+  "name": "country_TH",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:TH",
+  "label": "Thailand"
+ },
+ {
+  "name": "country_IL",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:IL",
+  "label": "Israel"
+ },
+ {
+  "name": "country_IR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:IR",
+  "label": "Iran"
+ },
+ {
+  "name": "country_PL",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:PL",
+  "label": "Poland"
+ },
+ {
+  "name": "country_TW",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:TW",
+  "label": "Taiwan"
+ },
+ {
+  "name": "country_CH",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:CH",
+  "label": "Switzerland"
+ },
+ {
+  "name": "country_IT",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:IT",
+  "label": "Italy"
+ },
+ {
+  "name": "country_KR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:KR",
+  "label": "South Korea"
+ },
+ {
+  "name": "country_DE",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:DE",
+  "label": "Germany"
+ },
+ {
+  "name": "country_AT",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:AT",
+  "label": "Austria"
+ },
+ {
+  "name": "country_FR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:FR",
+  "label": "France"
+ },
+ {
+  "name": "country_AU",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:AU",
+  "label": "Australia"
+ },
+ {
+  "name": "country_GB",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:GB",
+  "label": "United Kingdom"
+ },
+ {
+  "name": "country_ES",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:ES",
+  "label": "Spain"
+ },
+ {
+  "name": "country_US",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:US",
+  "label": "United States"
+ },
+ {
+  "name": "country_CA",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:CA",
+  "label": "Canada"
+ },
+ {
+  "name": "country_SE",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:SE",
+  "label": "Sweden"
+ },
+ {
+  "name": "country_BR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:BR",
+  "label": "Brazil"
+ },
+ {
+  "name": "country_NL",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:NL",
+  "label": "Netherlands"
+ },
+ {
+  "name": "country_JP",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.countries:JP",
+  "label": "Japan"
+ }
+]

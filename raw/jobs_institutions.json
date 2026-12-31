@@ -1,0 +1,965 @@
+[
+ {
+  "name": "inst_I4387154627",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4387154627",
+  "label": "Prince Sultan Military College of Health Sciences (Saudi Arabia)",
+  "base": "Prince Sultan Military College of Health Sciences",
+  "site_findings": 6,
+  "site_papers": 432,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I86613570",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I86613570",
+  "label": "Universidad Panamericana (Mexico)",
+  "base": "Universidad Panamericana",
+  "site_findings": 3,
+  "site_papers": 397,
+  "n_ids": 2
+ },
+ {
+  "name": "inst_I47164929",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I47164929",
+  "label": "Najran University (Saudi Arabia)",
+  "base": "Najran University",
+  "site_findings": 11,
+  "site_papers": 1941,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I142732210",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I142732210",
+  "label": "University of Engineering and Technology Lahore (Pakistan)",
+  "base": "University of Engineering and Technology Lahore",
+  "site_findings": 3,
+  "site_papers": 713,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I82952536",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I82952536",
+  "label": "King Khalid University (Saudi Arabia)",
+  "base": "King Khalid University",
+  "site_findings": 26,
+  "site_papers": 9080,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4387155047",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4387155047",
+  "label": "Hospital of Stomatology, Sun Yat-sen University (China)",
+  "base": "Hospital of Stomatology, Sun Yat-sen University",
+  "site_findings": 3,
+  "site_papers": 1291,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I163074564",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I163074564",
+  "label": "Gulf Medical University (United Arab Emirates)",
+  "base": "Gulf Medical University",
+  "site_findings": 3,
+  "site_papers": 1314,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I199702508",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I199702508",
+  "label": "Jouf University (Saudi Arabia)",
+  "base": "Jouf University",
+  "site_findings": 5,
+  "site_papers": 3745,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I52158045",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I52158045",
+  "label": "China Agricultural University (China)",
+  "base": "China Agricultural University",
+  "site_findings": 17,
+  "site_papers": 16081,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I28109999",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I28109999",
+  "label": "University of Medicine and Pharmacy of Craiova (Romania)",
+  "base": "University of Medicine and Pharmacy of Craiova",
+  "site_findings": 3,
+  "site_papers": 3081,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I125839683",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I125839683",
+  "label": "Beijing Institute of Technology (China)",
+  "base": "Beijing Institute of Technology",
+  "site_findings": 6,
+  "site_papers": 6301,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I29891158",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I29891158",
+  "label": "University of Sharjah (United Arab Emirates)",
+  "base": "University of Sharjah",
+  "site_findings": 4,
+  "site_papers": 4561,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210106614",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210106614",
+  "label": "Affiliated Hospital of Xuzhou Medical College (China)",
+  "base": "Affiliated Hospital of Xuzhou Medical College",
+  "site_findings": 3,
+  "site_papers": 3659,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I99364266",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I99364266",
+  "label": "Academy of Scientific and Innovative Research (India)",
+  "base": "Academy of Scientific and Innovative Research",
+  "site_findings": 3,
+  "site_papers": 4034,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I20231570",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I20231570",
+  "label": "Peking University (China)",
+  "base": "Peking University",
+  "site_findings": 27,
+  "site_papers": 41899,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I31683504",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I31683504",
+  "label": "Beijing Forestry University (China)",
+  "base": "Beijing Forestry University",
+  "site_findings": 3,
+  "site_papers": 4693,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I82880672",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I82880672",
+  "label": "Beihang University (China)",
+  "base": "Beihang University",
+  "site_findings": 4,
+  "site_papers": 6503,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210165441",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210165441",
+  "label": "Hangzhou Medical College (China)",
+  "base": "Hangzhou Medical College",
+  "site_findings": 3,
+  "site_papers": 5584,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210118397",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210118397",
+  "label": "Sichuan Academy of Medical Sciences & Sichuan Provincial People's Hospital (China)",
+  "base": "Sichuan Academy of Medical Sciences & Sichuan Provincial People's Hospital",
+  "site_findings": 3,
+  "site_papers": 5783,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210131174",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210131174",
+  "label": "Southwest Hospital (China)",
+  "base": "Southwest Hospital",
+  "site_findings": 3,
+  "site_papers": 5889,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I177388780",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I177388780",
+  "label": "Xuzhou Medical College (China)",
+  "base": "Xuzhou Medical College",
+  "site_findings": 3,
+  "site_papers": 6185,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I2802390878",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I2802390878",
+  "label": "Sir Run Run Shaw Hospital (China)",
+  "base": "Sir Run Run Shaw Hospital",
+  "site_findings": 4,
+  "site_papers": 8296,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I53411278",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I53411278",
+  "label": "Chengdu University of Traditional Chinese Medicine (China)",
+  "base": "Chengdu University of Traditional Chinese Medicine",
+  "site_findings": 4,
+  "site_papers": 8378,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I131434179",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I131434179",
+  "label": "Nanjing University of Chinese Medicine (China)",
+  "base": "Nanjing University of Chinese Medicine",
+  "site_findings": 5,
+  "site_papers": 10578,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I126520041",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I126520041",
+  "label": "University of Science and Technology of China (China)",
+  "base": "University of Science and Technology of China",
+  "site_findings": 7,
+  "site_papers": 16449,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I197323543",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I197323543",
+  "label": "Johannes Gutenberg University Mainz (Germany)",
+  "base": "Johannes Gutenberg University Mainz",
+  "site_findings": 4,
+  "site_papers": 9428,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I99065089",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I99065089",
+  "label": "Tsinghua University (China)",
+  "base": "Tsinghua University",
+  "site_findings": 11,
+  "site_papers": 26062,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210145693",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210145693",
+  "label": "Guangdong Academy of Medical Sciences (China)",
+  "base": "Guangdong Academy of Medical Sciences",
+  "site_findings": 3,
+  "site_papers": 7146,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210128921",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210128921",
+  "label": "The First Affiliated Hospital, Sun Yat-sen University (China)",
+  "base": "The First Affiliated Hospital, Sun Yat-sen University",
+  "site_findings": 5,
+  "site_papers": 11938,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210120234",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210120234",
+  "label": "Zhongnan Hospital of Wuhan University (China)",
+  "base": "Zhongnan Hospital of Wuhan University",
+  "site_findings": 3,
+  "site_papers": 7618,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210153930",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210153930",
+  "label": "Guangdong Provincial People's Hospital (China)",
+  "base": "Guangdong Provincial People's Hospital",
+  "site_findings": 3,
+  "site_papers": 8025,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I150229711",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I150229711",
+  "label": "University of Electronic Science and Technology of China (China)",
+  "base": "University of Electronic Science and Technology of China",
+  "site_findings": 5,
+  "site_papers": 13692,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I27781120",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I27781120",
+  "label": "Wenzhou Medical University (China)",
+  "base": "Wenzhou Medical University",
+  "site_findings": 5,
+  "site_papers": 13765,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I204983213",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I204983213",
+  "label": "Harbin Institute of Technology (China)",
+  "base": "Harbin Institute of Technology",
+  "site_findings": 3,
+  "site_papers": 8292,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I158842170",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I158842170",
+  "label": "Chongqing University (China)",
+  "base": "Chongqing University",
+  "site_findings": 3,
+  "site_papers": 8319,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210140357",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210140357",
+  "label": "Renmin Hospital of Wuhan University (China)",
+  "base": "Renmin Hospital of Wuhan University",
+  "site_findings": 3,
+  "site_papers": 8770,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I151075929",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I151075929",
+  "label": "Army Medical University (China)",
+  "base": "Army Medical University",
+  "site_findings": 5,
+  "site_papers": 14626,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I133868755",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I133868755",
+  "label": "Shanghai Medical College of Fudan University (China)",
+  "base": "Shanghai Medical College of Fudan University",
+  "site_findings": 4,
+  "site_papers": 11798,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I145487455",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I145487455",
+  "label": "Cairo University (Egypt)",
+  "base": "Cairo University",
+  "site_findings": 6,
+  "site_papers": 17817,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I87445476",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I87445476",
+  "label": "Xi'an Jiaotong University (China)",
+  "base": "Xi'an Jiaotong University",
+  "site_findings": 6,
+  "site_papers": 18047,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I180726961",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I180726961",
+  "label": "Shenzhen University (China)",
+  "base": "Shenzhen University",
+  "site_findings": 4,
+  "site_papers": 12566,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I78978612",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I78978612",
+  "label": "Yangzhou University (China)",
+  "base": "Yangzhou University",
+  "site_findings": 4,
+  "site_papers": 12573,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I162868743",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I162868743",
+  "label": "Tianjin University (China)",
+  "base": "Tianjin University",
+  "site_findings": 3,
+  "site_papers": 9648,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I130701444",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I130701444",
+  "label": "Georgia Institute of Technology (United States)",
+  "base": "Georgia Institute of Technology",
+  "site_findings": 5,
+  "site_papers": 16564,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I32021983",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I32021983",
+  "label": "Christian-Albrechts-Universität zu Kiel (Germany)",
+  "base": "Christian-Albrechts-Universität zu Kiel",
+  "site_findings": 3,
+  "site_papers": 10047,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I37461747",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I37461747",
+  "label": "Wuhan University (China)",
+  "base": "Wuhan University",
+  "site_findings": 5,
+  "site_papers": 16798,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I14243506",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I14243506",
+  "label": "Hong Kong Polytechnic University (Hong Kong SAR China)",
+  "base": "Hong Kong Polytechnic University",
+  "site_findings": 3,
+  "site_papers": 11045,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I185163786",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I185163786",
+  "label": "King Abdulaziz University (Saudi Arabia)",
+  "base": "King Abdulaziz University",
+  "site_findings": 5,
+  "site_papers": 18699,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I116953780",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I116953780",
+  "label": "Tongji University (China)",
+  "base": "Tongji University",
+  "site_findings": 7,
+  "site_papers": 26346,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210151987",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210151987",
+  "label": "Ministry of Agriculture and Rural Affairs (China)",
+  "base": "Ministry of Agriculture and Rural Affairs",
+  "site_findings": 4,
+  "site_papers": 15080,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I197869895",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I197869895",
+  "label": "Anhui Medical University (China)",
+  "base": "Anhui Medical University",
+  "site_findings": 3,
+  "site_papers": 11403,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I205237279",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I205237279",
+  "label": "Nankai University (China)",
+  "base": "Nankai University",
+  "site_findings": 3,
+  "site_papers": 11796,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I154099455",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I154099455",
+  "label": "Shandong University (China)",
+  "base": "Shandong University",
+  "site_findings": 7,
+  "site_papers": 28194,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I157773358",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I157773358",
+  "label": "Sun Yat-sen University (China)",
+  "base": "Sun Yat-sen University",
+  "site_findings": 10,
+  "site_papers": 41452,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210163399",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210163399",
+  "label": "Shandong First Medical University (China)",
+  "base": "Shandong First Medical University",
+  "site_findings": 3,
+  "site_papers": 12499,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I183067930",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I183067930",
+  "label": "Shanghai Jiao Tong University (China)",
+  "base": "Shanghai Jiao Tong University",
+  "site_findings": 17,
+  "site_papers": 70873,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I92039509",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I92039509",
+  "label": "Guangzhou Medical University (China)",
+  "base": "Guangzhou Medical University",
+  "site_findings": 3,
+  "site_papers": 13621,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I55732556",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I55732556",
+  "label": "Arizona State University (United States)",
+  "base": "Arizona State University",
+  "site_findings": 4,
+  "site_papers": 19481,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I76569877",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I76569877",
+  "label": "Southeast University (China)",
+  "base": "Southeast University",
+  "site_findings": 3,
+  "site_papers": 14855,
+  "n_ids": 2
+ },
+ {
+  "name": "inst_I3923682",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I3923682",
+  "label": "Soochow University (China)",
+  "base": "Soochow University",
+  "site_findings": 3,
+  "site_papers": 16243,
+  "n_ids": 2
+ },
+ {
+  "name": "inst_I28022161",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I28022161",
+  "label": "King Saud University (Saudi Arabia)",
+  "base": "King Saud University",
+  "site_findings": 6,
+  "site_papers": 32511,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I19820366",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I19820366",
+  "label": "Chinese Academy of Sciences (China)",
+  "base": "Chinese Academy of Sciences",
+  "site_findings": 19,
+  "site_papers": 115415,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I114457229",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I114457229",
+  "label": "University of Geneva (Switzerland)",
+  "base": "University of Geneva",
+  "site_findings": 3,
+  "site_papers": 18615,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I2802939634",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I2802939634",
+  "label": "Chinese PLA General Hospital (China)",
+  "base": "Chinese PLA General Hospital",
+  "site_findings": 3,
+  "site_papers": 18799,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I97565354",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I97565354",
+  "label": "University of Lausanne (Switzerland)",
+  "base": "University of Lausanne",
+  "site_findings": 3,
+  "site_papers": 19037,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I45084792",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I45084792",
+  "label": "University of Florence (Italy)",
+  "base": "University of Florence",
+  "site_findings": 3,
+  "site_papers": 19123,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I1344073410",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I1344073410",
+  "label": "Howard Hughes Medical Institute (United States)",
+  "base": "Howard Hughes Medical Institute",
+  "site_findings": 7,
+  "site_papers": 46451,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I21491767",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I21491767",
+  "label": "Aix-Marseille Université (France)",
+  "base": "Aix-Marseille Université",
+  "site_findings": 3,
+  "site_papers": 20603,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210165038",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210165038",
+  "label": "University of Chinese Academy of Sciences (China)",
+  "base": "University of Chinese Academy of Sciences",
+  "site_findings": 7,
+  "site_papers": 48099,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I161046081",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I161046081",
+  "label": "University of Freiburg (Germany)",
+  "base": "University of Freiburg",
+  "site_findings": 3,
+  "site_papers": 20708,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I165932596",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I165932596",
+  "label": "National University of Singapore (Singapore)",
+  "base": "National University of Singapore",
+  "site_findings": 5,
+  "site_papers": 34807,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I76130692",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I76130692",
+  "label": "Zhejiang University (China)",
+  "base": "Zhejiang University",
+  "site_findings": 9,
+  "site_papers": 62682,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I24943067",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I24943067",
+  "label": "Fudan University (China)",
+  "base": "Fudan University",
+  "site_findings": 8,
+  "site_papers": 56484,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I157725225",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I157725225",
+  "label": "University of Illinois Urbana-Champaign (United States)",
+  "base": "University of Illinois Urbana-Champaign",
+  "site_findings": 4,
+  "site_papers": 28542,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I881766915",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I881766915",
+  "label": "Nanjing University (China)",
+  "base": "Nanjing University",
+  "site_findings": 3,
+  "site_papers": 22329,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I1174212",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I1174212",
+  "label": "University of Southern California (United States)",
+  "base": "University of Southern California",
+  "site_findings": 7,
+  "site_papers": 54108,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I204730241",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I204730241",
+  "label": "Université Paris Cité (France)",
+  "base": "Université Paris Cité",
+  "site_findings": 3,
+  "site_papers": 26153,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210155236",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210155236",
+  "label": "National Research Council (Italy)",
+  "base": "National Research Council",
+  "site_findings": 3,
+  "site_papers": 26840,
+  "n_ids": 3
+ },
+ {
+  "name": "inst_I71267560",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I71267560",
+  "label": "University of Naples Federico II (Italy)",
+  "base": "University of Naples Federico II",
+  "site_findings": 3,
+  "site_papers": 27735,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I58200834",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I58200834",
+  "label": "Southern Medical University (China)",
+  "base": "Southern Medical University",
+  "site_findings": 3,
+  "site_papers": 30505,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I170897317",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I170897317",
+  "label": "Duke University (United States)",
+  "base": "Duke University",
+  "site_findings": 6,
+  "site_papers": 61011,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I183519381",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I183519381",
+  "label": "Capital Medical University (China)",
+  "base": "Capital Medical University",
+  "site_findings": 5,
+  "site_papers": 51587,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I47720641",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I47720641",
+  "label": "Huazhong University of Science and Technology (China)",
+  "base": "Huazhong University of Science and Technology",
+  "site_findings": 4,
+  "site_papers": 43244,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I4210089761",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I4210089761",
+  "label": "West China Hospital of Sichuan University (China)",
+  "base": "West China Hospital of Sichuan University",
+  "site_findings": 3,
+  "site_papers": 33113,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I139660479",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I139660479",
+  "label": "Central South University (China)",
+  "base": "Central South University",
+  "site_findings": 3,
+  "site_papers": 35823,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I202697423",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I202697423",
+  "label": "University of Zurich (Switzerland)",
+  "base": "University of Zurich",
+  "site_findings": 3,
+  "site_papers": 36713,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I204250578",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I204250578",
+  "label": "University of California, Irvine (United States)",
+  "base": "University of California, Irvine",
+  "site_findings": 3,
+  "site_papers": 36915,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I95457486",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I95457486",
+  "label": "University of California, Berkeley (United States)",
+  "base": "University of California, Berkeley",
+  "site_findings": 3,
+  "site_papers": 40723,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I200296433",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I200296433",
+  "label": "Chinese Academy of Medical Sciences & Peking Union Medical College (China)",
+  "base": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+  "site_findings": 4,
+  "site_papers": 55828,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I165143802",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I165143802",
+  "label": "The University of Queensland (Australia)",
+  "base": "The University of Queensland",
+  "site_findings": 3,
+  "site_papers": 43433,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I24185976",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I24185976",
+  "label": "Sichuan University (China)",
+  "base": "Sichuan University",
+  "site_findings": 3,
+  "site_papers": 47479,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I241749",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I241749",
+  "label": "University of Cambridge (United Kingdom)",
+  "base": "University of Cambridge",
+  "site_findings": 4,
+  "site_papers": 64783,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I124055696",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I124055696",
+  "label": "University of Copenhagen (Denmark)",
+  "base": "University of Copenhagen",
+  "site_findings": 3,
+  "site_papers": 50001,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I52357470",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I52357470",
+  "label": "The Ohio State University (United States)",
+  "base": "The Ohio State University",
+  "site_findings": 3,
+  "site_papers": 51453,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I32971472",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I32971472",
+  "label": "Yale University (United States)",
+  "base": "Yale University",
+  "site_findings": 5,
+  "site_papers": 86828,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I1294671590",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I1294671590",
+  "label": "Centre National de la Recherche Scientifique (France)",
+  "base": "Centre National de la Recherche Scientifique",
+  "site_findings": 8,
+  "site_papers": 139815,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I40120149",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I40120149",
+  "label": "University of Oxford (United Kingdom)",
+  "base": "University of Oxford",
+  "site_findings": 5,
+  "site_papers": 89903,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I150468666",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I150468666",
+  "label": "Emory University (United States)",
+  "base": "Emory University",
+  "site_findings": 4,
+  "site_papers": 72588,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I161318765",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I161318765",
+  "label": "University of California, Los Angeles (United States)",
+  "base": "University of California, Los Angeles",
+  "site_findings": 5,
+  "site_papers": 91250,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I1330342723",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I1330342723",
+  "label": "Mayo Clinic (United States)",
+  "base": "Mayo Clinic",
+  "site_findings": 3,
+  "site_papers": 76529,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I79576946",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I79576946",
+  "label": "University of Pennsylvania (United States)",
+  "base": "University of Pennsylvania",
+  "site_findings": 4,
+  "site_papers": 103250,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I180670191",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I180670191",
+  "label": "University of California, San Francisco (United States)",
+  "base": "University of California, San Francisco",
+  "site_findings": 4,
+  "site_papers": 108527,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I154526488",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I154526488",
+  "label": "Inserm (France)",
+  "base": "Inserm",
+  "site_findings": 4,
+  "site_papers": 123101,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I97018004",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I97018004",
+  "label": "Stanford University (United States)",
+  "base": "Stanford University",
+  "site_findings": 3,
+  "site_papers": 98268,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I185261750",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I185261750",
+  "label": "University of Toronto (Canada)",
+  "base": "University of Toronto",
+  "site_findings": 3,
+  "site_papers": 98914,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I27837315",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I27837315",
+  "label": "University of Michigan (United States)",
+  "base": "University of Michigan",
+  "site_findings": 3,
+  "site_papers": 102107,
+  "n_ids": 1
+ },
+ {
+  "name": "inst_I136199984",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,authorships.institutions.id:I136199984",
+  "label": "Harvard University (United States)",
+  "base": "Harvard University",
+  "site_findings": 3,
+  "site_papers": 245400,
+  "n_ids": 1
+ }
+]

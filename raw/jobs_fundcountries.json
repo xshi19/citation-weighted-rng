@@ -1,0 +1,127 @@
+[
+ {
+  "name": "fundcountry_SA",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:SA",
+  "label": "Saudi Arabia"
+ },
+ {
+  "name": "fundcountry_CN",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:CN",
+  "label": "China"
+ },
+ {
+  "name": "fundcountry_IN",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:IN",
+  "label": "India"
+ },
+ {
+  "name": "fundcountry_EG",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:EG",
+  "label": "Egypt"
+ },
+ {
+  "name": "fundcountry_MX",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:MX",
+  "label": "Mexico"
+ },
+ {
+  "name": "fundcountry_TR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:TR",
+  "label": "Türkiye"
+ },
+ {
+  "name": "fundcountry_HK",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:HK",
+  "label": "Hong Kong SAR China"
+ },
+ {
+  "name": "fundcountry_SG",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:SG",
+  "label": "Singapore"
+ },
+ {
+  "name": "fundcountry_DE",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:DE",
+  "label": "Germany"
+ },
+ {
+  "name": "fundcountry_EU",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:EU",
+  "label": "European Union"
+ },
+ {
+  "name": "fundcountry_DK",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:DK",
+  "label": "Denmark"
+ },
+ {
+  "name": "fundcountry_ES",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:ES",
+  "label": "Spain"
+ },
+ {
+  "name": "fundcountry_AT",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:AT",
+  "label": "Austria"
+ },
+ {
+  "name": "fundcountry_FR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:FR",
+  "label": "France"
+ },
+ {
+  "name": "fundcountry_CH",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:CH",
+  "label": "Switzerland"
+ },
+ {
+  "name": "fundcountry_TW",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:TW",
+  "label": "Taiwan"
+ },
+ {
+  "name": "fundcountry_BR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:BR",
+  "label": "Brazil"
+ },
+ {
+  "name": "fundcountry_IT",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:IT",
+  "label": "Italy"
+ },
+ {
+  "name": "fundcountry_KR",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:KR",
+  "label": "South Korea"
+ },
+ {
+  "name": "fundcountry_CA",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:CA",
+  "label": "Canada"
+ },
+ {
+  "name": "fundcountry_US",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:US",
+  "label": "United States"
+ },
+ {
+  "name": "fundcountry_AU",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:AU",
+  "label": "Australia"
+ },
+ {
+  "name": "fundcountry_SE",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:SE",
+  "label": "Sweden"
+ },
+ {
+  "name": "fundcountry_JP",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:JP",
+  "label": "Japan"
+ },
+ {
+  "name": "fundcountry_GB",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,funders.country_code:GB",
+  "label": "United Kingdom"
+ }
+]

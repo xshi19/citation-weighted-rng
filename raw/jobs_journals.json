@@ -1,0 +1,268 @@
+[
+ {
+  "name": "journal_S4210221150",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S4210221150",
+  "label": "PLOS Digital Health",
+  "site_findings": 3,
+  "site_papers": 1402
+ },
+ {
+  "name": "journal_S4210167893",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S4210167893",
+  "label": "Communications Medicine",
+  "site_findings": 3,
+  "site_papers": 1909
+ },
+ {
+  "name": "journal_S127916151",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S127916151",
+  "label": "The EMBO Journal",
+  "site_findings": 3,
+  "site_papers": 2480
+ },
+ {
+  "name": "journal_S2764964142",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2764964142",
+  "label": "JCI Insight",
+  "site_findings": 4,
+  "site_papers": 3668
+ },
+ {
+  "name": "journal_S64187185",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S64187185",
+  "label": "Nature Communications",
+  "site_findings": 97,
+  "site_papers": 90455
+ },
+ {
+  "name": "journal_S1983995261",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S1983995261",
+  "label": "PeerJ",
+  "site_findings": 23,
+  "site_papers": 21857
+ },
+ {
+  "name": "journal_S4210178049",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S4210178049",
+  "label": "PeerJ Computer Science",
+  "site_findings": 3,
+  "site_papers": 2943
+ },
+ {
+  "name": "journal_S4210225776",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S4210225776",
+  "label": "Communications Biology",
+  "site_findings": 9,
+  "site_papers": 10958
+ },
+ {
+  "name": "journal_S160567915",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S160567915",
+  "label": "Journal of Orthopaedic Surgery and Research",
+  "site_findings": 4,
+  "site_papers": 7514
+ },
+ {
+  "name": "journal_S154343897",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S154343897",
+  "label": "PLOS Biology",
+  "site_findings": 4,
+  "site_papers": 8758
+ },
+ {
+  "name": "journal_S101949793",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S101949793",
+  "label": "Sensors",
+  "site_findings": 37,
+  "site_papers": 82364
+ },
+ {
+  "name": "journal_S4210179121",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S4210179121",
+  "label": "Bioengineering",
+  "site_findings": 3,
+  "site_papers": 7111
+ },
+ {
+  "name": "journal_S2898358376",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2898358376",
+  "label": "iScience",
+  "site_findings": 7,
+  "site_papers": 17729
+ },
+ {
+  "name": "journal_S118428158",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S118428158",
+  "label": "Frontiers in Aging Neuroscience",
+  "site_findings": 3,
+  "site_papers": 8608
+ },
+ {
+  "name": "journal_S2597052008",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2597052008",
+  "label": "Frontiers in Medicine",
+  "site_findings": 9,
+  "site_papers": 27911
+ },
+ {
+  "name": "journal_S1336409049",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S1336409049",
+  "label": "eLife",
+  "site_findings": 6,
+  "site_papers": 19796
+ },
+ {
+  "name": "journal_S137773608",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S137773608",
+  "label": "Nature",
+  "site_findings": 3,
+  "site_papers": 10587
+ },
+ {
+  "name": "journal_S122317144",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S122317144",
+  "label": "Brain Sciences",
+  "site_findings": 3,
+  "site_papers": 11090
+ },
+ {
+  "name": "journal_S2595931848",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2595931848",
+  "label": "Frontiers in Public Health",
+  "site_findings": 8,
+  "site_papers": 32520
+ },
+ {
+  "name": "journal_S9692511",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S9692511",
+  "label": "Frontiers in Psychology",
+  "site_findings": 13,
+  "site_papers": 55198
+ },
+ {
+  "name": "journal_S96975567",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S96975567",
+  "label": "Frontiers in Neurology",
+  "site_findings": 5,
+  "site_papers": 22497
+ },
+ {
+  "name": "journal_S194631498",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S194631498",
+  "label": "Genes",
+  "site_findings": 3,
+  "site_papers": 15403
+ },
+ {
+  "name": "journal_S2596909297",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2596909297",
+  "label": "Frontiers in Nutrition",
+  "site_findings": 3,
+  "site_papers": 15718
+ },
+ {
+  "name": "journal_S2597401208",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2597401208",
+  "label": "Frontiers in Endocrinology",
+  "site_findings": 4,
+  "site_papers": 22038
+ },
+ {
+  "name": "journal_S2597340651",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2597340651",
+  "label": "Frontiers in Genetics",
+  "site_findings": 3,
+  "site_papers": 17356
+ },
+ {
+  "name": "journal_S52732750",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S52732750",
+  "label": "Frontiers in Physiology",
+  "site_findings": 3,
+  "site_papers": 20312
+ },
+ {
+  "name": "journal_S202381698",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S202381698",
+  "label": "PLOS One",
+  "site_findings": 49,
+  "site_papers": 345585
+ },
+ {
+  "name": "journal_S4210172076",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S4210172076",
+  "label": "Diagnostics",
+  "site_findings": 3,
+  "site_papers": 21248
+ },
+ {
+  "name": "journal_S2737427234",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2737427234",
+  "label": "Science Advances",
+  "site_findings": 3,
+  "site_papers": 21429
+ },
+ {
+  "name": "journal_S132108250",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S132108250",
+  "label": "Frontiers in Pharmacology",
+  "site_findings": 4,
+  "site_papers": 33219
+ },
+ {
+  "name": "journal_S4306402567",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S4306402567",
+  "label": "bioRxiv",
+  "site_findings": 4,
+  "site_papers": 36310
+ },
+ {
+  "name": "journal_S2737939966",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2737939966",
+  "label": "Foods",
+  "site_findings": 3,
+  "site_papers": 27930
+ },
+ {
+  "name": "journal_S196734849",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S196734849",
+  "label": "Scientific Reports",
+  "site_findings": 32,
+  "site_papers": 303604
+ },
+ {
+  "name": "journal_S18714766",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S18714766",
+  "label": "Materials",
+  "site_findings": 6,
+  "site_papers": 59187
+ },
+ {
+  "name": "journal_S108911230",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S108911230",
+  "label": "Molecules",
+  "site_findings": 4,
+  "site_papers": 65688
+ },
+ {
+  "name": "journal_S2737969411",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2737969411",
+  "label": "Journal of Clinical Medicine",
+  "site_findings": 3,
+  "site_papers": 55165
+ },
+ {
+  "name": "journal_S10623703",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S10623703",
+  "label": "International Journal of Molecular Sciences",
+  "site_findings": 3,
+  "site_papers": 116918
+ },
+ {
+  "name": "journal_S2738950867",
+  "filter": "ids.pmcid:!null,publication_year:2000-2026,primary_location.source.id:S2738950867",
+  "label": "Cureus",
+  "site_findings": 3,
+  "site_papers": 120807
+ }
+]

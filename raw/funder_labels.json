@@ -1,0 +1,554 @@
+{
+ "F4320306076": {
+  "name": "National Science Foundation",
+  "source": "openalex"
+ },
+ "F4320306078": {
+  "name": "U.S. Department of Defense",
+  "source": "openalex"
+ },
+ "F4320306082": {
+  "name": "Howard Hughes Medical Institute",
+  "source": "openalex"
+ },
+ "F4320306136": {
+  "name": "Michael J. Fox Foundation for Parkinson's Research",
+  "source": "openalex"
+ },
+ "F4320306811": {
+  "name": "Research to Prevent Blindness",
+  "source": "openalex"
+ },
+ "F4320308269": {
+  "name": "Alexander von Humboldt-Stiftung",
+  "source": "openalex"
+ },
+ "F4320309612": {
+  "name": "Natural Science Foundation of Shanghai",
+  "source": "openalex"
+ },
+ "F4320311904": {
+  "name": "Wellcome Trust",
+  "source": "openalex"
+ },
+ "F4320317799": {
+  "name": "Health Commission of Hebei Province",
+  "source": "openalex"
+ },
+ "F4320319880": {
+  "name": "Government of Canada",
+  "source": "openalex"
+ },
+ "F4320320300": {
+  "name": "European Commission",
+  "source": "openalex"
+ },
+ "F4320320717": {
+  "name": "Department of Biotechnology, Ministry of Science and Technology, India",
+  "source": "openalex"
+ },
+ "F4320320719": {
+  "name": "Department of Science and Technology, Ministry of Science and Technology, India",
+  "source": "openalex"
+ },
+ "F4320320879": {
+  "name": "Deutsche Forschungsgemeinschaft",
+  "source": "openalex"
+ },
+ "F4320320912": {
+  "name": "Ministry of Education, Culture, Sports, Science and Technology",
+  "source": "openalex"
+ },
+ "F4320320924": {
+  "name": "Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung",
+  "source": "openalex"
+ },
+ "F4320321001": {
+  "name": "National Natural Science Foundation of China",
+  "source": "openalex"
+ },
+ "F4320321106": {
+  "name": "Ministry of Education of the People's Republic of China",
+  "source": "openalex"
+ },
+ "F4320321133": {
+  "name": "Chinese Academy of Sciences",
+  "source": "openalex"
+ },
+ "F4320321181": {
+  "name": "Austrian Science Fund",
+  "source": "openalex"
+ },
+ "F4320321543": {
+  "name": "China Postdoctoral Science Foundation",
+  "source": "openalex"
+ },
+ "F4320321605": {
+  "name": "Government of Jiangsu Province",
+  "source": "openalex"
+ },
+ "F4320321655": {
+  "name": "Science and Technology Development Fund",
+  "source": "openalex"
+ },
+ "F4320321851": {
+  "name": "Fudan University",
+  "source": "openalex"
+ },
+ "F4320321885": {
+  "name": "Science and Technology Commission of Shanghai Municipality",
+  "source": "openalex"
+ },
+ "F4320322120": {
+  "name": "National Research Foundation of Korea",
+  "source": "openalex"
+ },
+ "F4320322434": {
+  "name": "Max-Planck-Gesellschaft",
+  "source": "openalex"
+ },
+ "F4320322436": {
+  "name": "Novo Nordisk",
+  "source": "openalex"
+ },
+ "F4320322724": {
+  "name": "Ministry of Education, India",
+  "source": "openalex"
+ },
+ "F4320322725": {
+  "name": "China Scholarship Council",
+  "source": "openalex"
+ },
+ "F4320322769": {
+  "name": "Natural Science Foundation of Jiangsu Province",
+  "source": "openalex"
+ },
+ "F4320322919": {
+  "name": "Natural Science Foundation of Beijing Municipality",
+  "source": "openalex"
+ },
+ "F4320322922": {
+  "name": "Science and Technology Department of Sichuan Province",
+  "source": "openalex"
+ },
+ "F4320322999": {
+  "name": "Shanghai Jiao Tong University",
+  "source": "openalex"
+ },
+ "F4320323172": {
+  "name": "Natural Science Foundation of Chongqing",
+  "source": "openalex"
+ },
+ "F4320324174": {
+  "name": "Natural Science Foundation of Shandong Province",
+  "source": "openalex"
+ },
+ "F4320324433": {
+  "name": "King Khalid University",
+  "source": "openalex"
+ },
+ "F4320324787": {
+  "name": "Peking University",
+  "source": "openalex"
+ },
+ "F4320325124": {
+  "name": "CYTED Ciencia y Tecnología para el Desarrollo",
+  "source": "openalex"
+ },
+ "F4320325599": {
+  "name": "University of Science and Technology of China",
+  "source": "openalex"
+ },
+ "F4320325957": {
+  "name": "Novo Nordisk Fonden",
+  "source": "openalex"
+ },
+ "F4320327803": {
+  "name": "Shanghai Rising-Star Program",
+  "source": "openalex"
+ },
+ "F4320327918": {
+  "name": "H. Lundbeck A/S",
+  "source": "openalex"
+ },
+ "F4320328359": {
+  "name": "Ministry of Science and ICT, South Korea",
+  "source": "openalex"
+ },
+ "F4320329860": {
+  "name": "National Science and Technology Major Project",
+  "source": "openalex"
+ },
+ "F4320332161": {
+  "name": "National Institutes of Health",
+  "source": "openalex"
+ },
+ "F4320332167": {
+  "name": "Directorate for Biological Sciences",
+  "source": "openalex"
+ },
+ "F4320332999": {
+  "name": "Horizon 2020 Framework Programme",
+  "source": "openalex"
+ },
+ "F4320334506": {
+  "name": "Canadian Institutes of Health Research",
+  "source": "openalex"
+ },
+ "F4320334593": {
+  "name": "Natural Sciences and Engineering Research Council of Canada",
+  "source": "openalex"
+ },
+ "F4320334626": {
+  "name": "Medical Research Council",
+  "source": "openalex"
+ },
+ "F4320334627": {
+  "name": "Engineering and Physical Sciences Research Council",
+  "source": "openalex"
+ },
+ "F4320334629": {
+  "name": "Biotechnology and Biological Sciences Research Council",
+  "source": "openalex"
+ },
+ "F4320334704": {
+  "name": "Australian Research Council",
+  "source": "openalex"
+ },
+ "F4320334764": {
+  "name": "Japan Society for the Promotion of Science",
+  "source": "openalex"
+ },
+ "F4320334771": {
+  "name": "Science and Engineering Research Board",
+  "source": "openalex"
+ },
+ "F4320335322": {
+  "name": "European Regional Development Fund",
+  "source": "openalex"
+ },
+ "F4320335598": {
+  "name": "Agencia Estatal de Investigación",
+  "source": "openalex"
+ },
+ "F4320335777": {
+  "name": "National Key Research and Development Program of China",
+  "source": "openalex"
+ },
+ "F4320335787": {
+  "name": "Fundamental Research Funds for the Central Universities",
+  "source": "openalex"
+ },
+ "F4320335900": {
+  "name": "Central Mechanical Engineering Research Institute, Council of Scientific and Industrial Research",
+  "source": "openalex"
+ },
+ "F4320337111": {
+  "name": "Basic and Applied Basic Research Foundation of Guangdong Province",
+  "source": "openalex"
+ },
+ "F4320337337": {
+  "name": "National Institute on Aging",
+  "source": "openalex"
+ },
+ "F4320337338": {
+  "name": "National Heart, Lung, and Blood Institute",
+  "source": "openalex"
+ },
+ "F4320337346": {
+  "name": "National Institute of Mental Health",
+  "source": "openalex"
+ },
+ "F4320337350": {
+  "name": "National Eye Institute",
+  "source": "openalex"
+ },
+ "F4320337351": {
+  "name": "National Cancer Institute",
+  "source": "openalex"
+ },
+ "F4320337352": {
+  "name": "National Institute on Deafness and Other Communication Disorders",
+  "source": "openalex"
+ },
+ "F4320337354": {
+  "name": "National Institute of General Medical Sciences",
+  "source": "openalex"
+ },
+ "F4320337357": {
+  "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+  "source": "openalex"
+ },
+ "F4320337359": {
+  "name": "National Institute of Neurological Disorders and Stroke",
+  "source": "openalex"
+ },
+ "F4320337363": {
+  "name": "National Institute of Biomedical Imaging and Bioengineering",
+  "source": "openalex"
+ },
+ "F4320338335": {
+  "name": "H2020 European Research Council",
+  "source": "openalex"
+ },
+ "F4320338453": {
+  "name": "HORIZON EUROPE European Research Council",
+  "source": "openalex"
+ },
+ "F4320338464": {
+  "name": "Natural Science Foundation of Zhejiang Province",
+  "source": "openalex"
+ },
+ "F7311471023": {
+  "name": "NextGenerationEU",
+  "source": "openalex"
+ },
+ "affiliated-hospital-of-xuzhou-medical-university": {
+  "name": "Affiliated Hospital of Xuzhou Medical University",
+  "source": "statement"
+ },
+ "alexander-von-humboldt-foundation": {
+  "name": "Alexander von Humboldt Foundation",
+  "source": "statement"
+ },
+ "australian-research-council": {
+  "name": "Australian Research Council",
+  "source": "statement"
+ },
+ "austrian-science-fund": {
+  "name": "Austrian Science Fund",
+  "source": "statement"
+ },
+ "beijing-municipal-science-technology-commission": {
+  "name": "Beijing Municipal Science & Technology Commission",
+  "source": "statement"
+ },
+ "beijing-natural-science-foundation": {
+  "name": "Beijing Natural Science Foundation",
+  "source": "statement"
+ },
+ "canadian-institutes-of-health-research": {
+  "name": "Canadian Institutes of Health Research",
+  "source": "statement"
+ },
+ "china-association-for-science-and-technology": {
+  "name": "China Association for Science and Technology",
+  "source": "statement"
+ },
+ "china-postdoctoral-science-foundation": {
+  "name": "China Postdoctoral Science Foundation",
+  "source": "statement"
+ },
+ "china-scholarship-council": {
+  "name": "China Scholarship Council",
+  "source": "statement"
+ },
+ "chinese-academy-of-sciences": {
+  "name": "Chinese Academy of Sciences",
+  "source": "statement"
+ },
+ "department-of-education-of-anhui-province": {
+  "name": "Department of Education of Anhui Province",
+  "source": "statement"
+ },
+ "department-of-education-of-guangdong-province": {
+  "name": "Department of Education of Guangdong Province",
+  "source": "statement"
+ },
+ "department-of-education-of-jiangsu-province": {
+  "name": "Department of Education of Jiangsu Province",
+  "source": "statement"
+ },
+ "department-of-education-of-liaoning-province": {
+  "name": "Department of Education of Liaoning Province",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-government-of-india": {
+  "name": "Department of Science and Technology, Government of India",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-of-guangdong-province": {
+  "name": "Department of Science and Technology of Guangdong Province",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-of-hubei-province": {
+  "name": "Department of Science and Technology of Hubei Province",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-of-jiangsu-province": {
+  "name": "Department of Science and Technology of Jiangsu Province",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-of-shaanxi-province": {
+  "name": "Department of Science and Technology of Shaanxi Province",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-of-sichuan-province": {
+  "name": "Department of Science and Technology of Sichuan Province",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-of-yunnan-province": {
+  "name": "Department of Science and Technology of Yunnan Province",
+  "source": "statement"
+ },
+ "department-of-science-and-technology-of-zhejiang-province": {
+  "name": "Department of Science and Technology of Zhejiang Province",
+  "source": "statement"
+ },
+ "esther-a-and-joseph-klingenstein-fund": {
+  "name": "Esther A. and Joseph Klingenstein Fund",
+  "source": "statement"
+ },
+ "european-commission": {
+  "name": "European Commission",
+  "source": "statement"
+ },
+ "german-research-foundation-dfg": {
+  "name": "German Research Foundation (DFG)",
+  "source": "statement"
+ },
+ "guangzhou-science-and-technology-bureau": {
+  "name": "Guangzhou Science and Technology Bureau",
+  "source": "statement"
+ },
+ "hebei-provincial-health-commission": {
+  "name": "Hebei Provincial Health Commission",
+  "source": "statement"
+ },
+ "howard-hughes-medical-institute": {
+  "name": "Howard Hughes Medical Institute",
+  "source": "statement"
+ },
+ "japan-science-and-technology-agency": {
+  "name": "Japan Science and Technology Agency",
+  "source": "statement"
+ },
+ "japan-society-for-the-promotion-of-science": {
+  "name": "Japan Society for the Promotion of Science",
+  "source": "statement"
+ },
+ "king-khalid-university": {
+  "name": "King Khalid University",
+  "source": "statement"
+ },
+ "max-planck-society": {
+  "name": "Max Planck Society",
+  "source": "statement"
+ },
+ "ministry-of-agriculture-and-rural-affairs-of-the-people-s-republic-of-china": {
+  "name": "Ministry of Agriculture and Rural Affairs of the People's Republic of China",
+  "source": "statement"
+ },
+ "ministry-of-education-culture-sports-science-and-technology": {
+  "name": "Ministry of Education, Culture, Sports, Science and Technology",
+  "source": "statement"
+ },
+ "ministry-of-education-of-the-people-s-republic-of-china": {
+  "name": "Ministry of Education of the People's Republic of China",
+  "source": "statement"
+ },
+ "ministry-of-education-singapore": {
+  "name": "Ministry of Education, Singapore",
+  "source": "statement"
+ },
+ "ministry-of-science-and-ict": {
+  "name": "Ministry of Science and ICT",
+  "source": "statement"
+ },
+ "ministry-of-science-and-technology-of-the-people-s-republic-of-china": {
+  "name": "Ministry of Science and Technology of the People's Republic of China",
+  "source": "statement"
+ },
+ "national-institutes-of-health": {
+  "name": "National Institutes of Health",
+  "source": "statement"
+ },
+ "national-natural-science-foundation-of-china": {
+  "name": "National Natural Science Foundation of China",
+  "source": "statement"
+ },
+ "national-research-foundation-of-korea": {
+  "name": "National Research Foundation of Korea",
+  "source": "statement"
+ },
+ "national-science-foundation": {
+  "name": "National Science Foundation",
+  "source": "statement"
+ },
+ "natural-science-foundation-of-chongqing": {
+  "name": "Natural Science Foundation of Chongqing",
+  "source": "statement"
+ },
+ "natural-science-foundation-of-fujian-province": {
+  "name": "Natural Science Foundation of Fujian Province",
+  "source": "statement"
+ },
+ "natural-science-foundation-of-hubei-province": {
+  "name": "Natural Science Foundation of Hubei Province",
+  "source": "statement"
+ },
+ "natural-science-foundation-of-jiangsu-province": {
+  "name": "Natural Science Foundation of Jiangsu Province",
+  "source": "statement"
+ },
+ "natural-science-foundation-of-shandong-province": {
+  "name": "Natural Science Foundation of Shandong Province",
+  "source": "statement"
+ },
+ "natural-science-foundation-of-zhejiang-province": {
+  "name": "Natural Science Foundation of Zhejiang Province",
+  "source": "statement"
+ },
+ "natural-sciences-and-engineering-research-council-of-canada": {
+  "name": "Natural Sciences and Engineering Research Council of Canada",
+  "source": "statement"
+ },
+ "novo-nordisk-foundation": {
+  "name": "Novo Nordisk Foundation",
+  "source": "statement"
+ },
+ "peking-university": {
+  "name": "Peking University",
+  "source": "statement"
+ },
+ "research-grants-council-of-hong-kong": {
+  "name": "Research Grants Council of Hong Kong",
+  "source": "statement"
+ },
+ "research-to-prevent-blindness": {
+  "name": "Research to Prevent Blindness",
+  "source": "statement"
+ },
+ "science-and-technology-commission-of-shanghai-municipality": {
+  "name": "Science and Technology Commission of Shanghai Municipality",
+  "source": "statement"
+ },
+ "shanghai-municipal-education-commission": {
+  "name": "Shanghai Municipal Education Commission",
+  "source": "statement"
+ },
+ "shenzhen-science-and-technology-innovation-commission": {
+  "name": "Shenzhen Science and Technology Innovation Commission",
+  "source": "statement"
+ },
+ "simons-foundation": {
+  "name": "Simons Foundation",
+  "source": "statement"
+ },
+ "swiss-national-science-foundation": {
+  "name": "Swiss National Science Foundation",
+  "source": "statement"
+ },
+ "uk-research-and-innovation": {
+  "name": "UK Research and Innovation",
+  "source": "statement"
+ },
+ "united-states-department-of-defense": {
+  "name": "United States Department of Defense",
+  "source": "statement"
+ },
+ "zhejiang-provincial-health-commission": {
+  "name": "Zhejiang Provincial Health Commission",
+  "source": "statement"
+ }
+}
