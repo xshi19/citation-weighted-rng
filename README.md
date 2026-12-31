@@ -70,6 +70,7 @@ Formulas, the denominator method, and the bootstrap are in [METHODS.md](METHODS.
 - `scripts/extract_snapshot_pmc.py` — extract PMC works from the public snapshot. Resumable: parts already in `raw/snapshot_pmc/` are skipped.
 - `scripts/fetch_api_citation_histograms.py` — exact live citation histograms for denominator groups. Resumable.
 - `scripts/analyze_citation_weighted.py` — weighted indices, intervals, tables and charts.
+- `scripts/make_x_figure.py` — create the simple Chinese and English comparison figures for general readers (`figures/x_simple_zh.png`, `figures/x_simple_en.png`). Requires a CJK font such as Noto Sans CJK SC, or set `CJK_FONT` to a font file.
 - `scripts/reproduce.sh` — run the steps above in order.
 - `results/` — one CSV per index, plus `summary.json`.
 - `figures/` — PNG charts comparing the site rate with the weighted rates.
